@@ -1,0 +1,21 @@
+# Environment configuration
+.env
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated model artifacts
+models/*
+
+# Temporary files
+*.log
